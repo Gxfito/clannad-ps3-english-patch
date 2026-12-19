@@ -53,7 +53,7 @@ This repository contains the installer source. The Windows executable bundles th
 
 ## Important Note
 
-This was fully Vibecoded with the help of ChatGPT and Claude
+This was fully Vibecoded with the help of ChatGPT and Claude in terms of making the patcher and unpackaging/repackaging the game files, in terms of the main translation of the game, it was taken from the PC port of CLANNAD, the AI only translated some texts that were exclusive to the PS3 version that weren't on the PC port.
 
 ## Credits
 
