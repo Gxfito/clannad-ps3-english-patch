@@ -1,4 +1,4 @@
-# CLANNAD PS3 English Patcher v1.0
+# CLANNAD PS3 English Patch v1.0
 
 A port of the official English translation for CLANNAD for the Playstation 3, it includes a easy to setup .exe patcher.
 
@@ -42,23 +42,9 @@ This repository contains the installer source. The Windows executable bundles th
 | `assets.py` and `build.py` | Prepare the artwork and build the installer |
 | `Tests.cs` | Test installation and restoration on temporary copies |
 
-### Build on Windows
+## Important Note
 
-Install Python 3 and the .NET Framework C# compiler. From the repository root, run the following commands with your own paths.
-
-```powershell
-python -m pip install Pillow
-python assets.py "D:\Games\Clannad (Japan)\PS3_GAME"
-python build.py "D:\Patches\CLANNAD_PS3_English_Patch_v1.1.zip" --test
-```
-
-The build produces the patcher, a SHA-256 checksum and `Tests.exe`. To run the tests, allow 10 GiB of free space and provide the Japanese game and the English reference mod containing `EBOOT.BIN`.
-
-```powershell
-.\Tests.exe "D:\Games\Clannad (Japan)\PS3_GAME\USRDIR" "D:\EnglishMod\USRDIR"
-```
-
-The tests check file contents, cancellation, backups and restoration. They do not test gameplay on a console.
+This was fully Vibecoded with the help of ChatGPT and Claude
 
 ## Credits
 
