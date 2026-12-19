@@ -7,6 +7,15 @@ A port of the official English translation for CLANNAD for the Playstation 3, it
 
 ![CLANNAD English Patcher showing the game folder selector and patch contents](docs/preview.png)
 
+## Screenshots
+
+<img src="docs/screenshots/01.png" width="49%" alt="Title screen">
+<img src="docs/screenshots/02.png" width="49%" alt="Settings menu">
+<img src="docs/screenshots/03.png" width="49%" alt="Opening">
+<img src="docs/screenshots/04.png" width="49%" alt="First dialogue">
+<img src="docs/screenshots/05.png" width="49%" alt="Date card">
+<img src="docs/screenshots/06.png" width="49%" alt="Sunohara">
+
 ## Installation
 
 You’ll need Windows x64 with .NET Framework 4.8, a Modded Playstation 3 with either HEN or CFW, a copy of the Japanese game (BLJM60329) in folder format and 5 GB of free space.
