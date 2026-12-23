@@ -1,4 +1,4 @@
-# CLANNAD PS3 English Patch v1.0
+# CLANNAD PS3 English Patch
 
 A port of the official English translation for CLANNAD for the Playstation 3, it includes a easy to setup .exe patcher.
 
